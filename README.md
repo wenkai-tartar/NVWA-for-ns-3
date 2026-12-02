@@ -208,4 +208,5 @@ In *Proceedings of the ACM SIGCOMM 2026 Conference* (SIGCOMM '26),
 
 ## Links
 
+- Artifact repository: <https://github.com/wenkai-tartar/Nvwa-artifact>
 - ns-3 project: <https://www.nsnam.org/>
